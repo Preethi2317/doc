@@ -1,0 +1,15 @@
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Env files (keep secrets out of git)
+.env
+frontend/.env
+*.env
+*.env.*
+
+# OS/editor
+.DS_Store
+.cursor/
+
